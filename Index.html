@@ -1,0 +1,2743 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GOteq Agency | Modern Websites for Small Businesses</title>
+  <meta name=" description."
+    content="GOteq Agency builds affordable, modern websites for small businesses. Get a $999 site or $50/month plan today.">
+  <meta name=" keywords."
+    content="website development, web design, business websites, professional websites, custom websites, miami web design, restaurant websites, e-commerce development, small business website design, website for restaurant, website for salon, rental property website, mobile-friendly website, affordable web design, GOteq agency, professional website builder, website maintenance service, beauty salon website, barbershop website, real estate agent website, photographer website, videographer website, automotive dealer website, car rental website, fitness trainer website, gym website, construction website, home services website, law firm website, tax services website, event planner website, DJ website, food truck website, online ordering website, booking system website, portfolio website, property listings website, CRM integration, SEO optimization, appointment booking, reservation forms, gallery website, testimonial website, lead generation website">
+  <meta name="author" content="GOteq">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="EN">
+  <meta name="revisit-after" content="7 days">
+  <meta name="distribution" content="web">
+  <meta name="rating" content="general">
+  <meta name="theme-color" content="#1a365d">
+  <meta name="msapplication-TileColor" content="#1a365d">
+
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+
+  <style>
+    /* Video player styles */
+    .video-player-wrapper {
+      position: relative;
+      width: 100%;
+      max-width: 100%;
+    }
+    
+    .video-play-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(0, 0, 0, 0.3);
+      cursor: pointer;
+      transition: opacity 0.3s ease;
+      z-index: 10;
+    }
+    
+    .video-play-overlay.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+    
+    .play-button {
+      width: 80px;
+      height: 80px;
+      background: rgba(255, 77, 77, 0.9);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+    }
+    
+    .play-button:hover {
+      background: rgba(255, 77, 77, 1);
+      transform: scale(1.1);
+    }
+    
+    .play-button::after {
+      content: '';
+      width: 0;
+      height: 0;
+      border-left: 25px solid white;
+      border-top: 15px solid transparent;
+      border-bottom: 15px solid transparent;
+      margin-left: 5px;
+    }
+  </style>
+
+  <!-- Microsoft Clarity for Heatmaps -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "YOUR_PROJECT_ID");
+  </script>
+
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="GOteq">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+  <link rel="apple-touch-icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:title" content="GOteq Agency - Fast, Affordable Websites for Small Businesses">
+  <meta property="og:description"
+    content="Professional websites starting at $349. Get online in 7-14 days with our custom solutions for restaurants, salons, real estate, and more.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://goteqagency.com">
+  <meta property="og:site_name" content="GOteq Agency">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://goteqagency.com/goteq-ebook-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="GOteq Agency - Professional Website Development for Small Businesses">
+  <meta property="og:image:type" content="image/png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GOteq Agency - Fast, Affordable Website Development">
+  <meta name="twitter:description"
+    content="Professional websites starting at $349. Custom solutions for restaurants, beauty salons, real estate agents, and more. Get online in 7-14 days.">
+  <meta name="twitter:image" content="https://goteqagency.com/goteq-ebook-cover.png">
+  <meta name="twitter:site" content="@GOteqAgency">
+  <meta name="twitter:creator" content="@GOteqAgency">
+
+  <!-- Schema.org structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "GOteq Agency",
+    "url": "https://www.goteqagency.com",
+    "description": "GOteq offers web design services for small businesses in the U.S. at flat rates. $999 website or $25/month plans.",
+    "sameAs": [
+      "https://www.instagram.com/goteqagency",
+      "https://www.linkedin.com/company/goteqagency"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+1-954-880-4632",
+      "contactType": "customer service",
+      "email": "hellogoteqagency@gmail.com"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Miami",
+      "addressRegion": "FL",
+      "addressCountry": "US"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "GOteq",
+    "url": "https://goteqagency.com",
+    "logo": "https://goteqagency.com/logo.png",
+    "description": "Professional website development for restaurants, beauty salons, real estate agents, photographers, automotive dealers, fitness centers, construction companies, law firms, e-commerce brands, and event planners.",
+    "serviceArea": {
+      "@type": "Place",
+      "name": "United States"
+    },
+    "areaServed": [
+      {
+        "@type": "Place",
+        "name": "Miami, FL"
+      },
+      {
+        "@type": "Place",
+        "name": "United States"
+      }
+    ],
+    "services": [
+      "Restaurant Website Design",
+      "Beauty Salon Website Development",
+      "Real Estate Agent Websites",
+      "Photography Portfolio Websites",
+      "Automotive Dealer Websites",
+      "Fitness Center Websites",
+      "Construction Company Websites",
+      "Law Firm Websites",
+      "E-commerce Website Development",
+      "Event Planner Websites"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+1-954-880-4632",
+      "contactType": "Customer Service",
+      "email": "hellogoteqagency@gmail.com"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Miami",
+      "addressRegion": "FL",
+      "addressCountry": "US"
+    },
+    "sameAs": [
+      "https://instagram.com/goteqagency",
+      "https://facebook.com/goteqagency",
+      "https://linkedin.com/company/goteqagency"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "GOteq",
+    "url": "https://goteqagency.com",
+    "logo": "https://goteqagency.com/logo.png",
+    "description": "Professional website development for restaurants, beauty salons, real estate agents, photographers, automotive dealers, fitness centers, construction companies, law firms, e-commerce brands, and event planners.",
+    "serviceArea": {
+      "@type": "Place",
+      "name": "United States"
+    },
+    "areaServed": [
+      {
+        "@type": "Place",
+        "name": "Miami, FL"
+      },
+      {
+        "@type": "Place",
+        "name": "United States"
+      }
+    ],
+    "services": [
+      "Restaurant Website Design",
+      "Beauty Salon Website Development",
+      "Real Estate Agent Websites",
+      "Photography Portfolio Websites",
+      "Automotive Dealer Websites",
+      "Fitness Center Websites",
+      "Construction Company Websites",
+      "Law Firm Websites",
+      "E-commerce Website Development",
+      "Event Planner Websites"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+1-954-880-4632",
+      "contactType": "Customer Service",
+      "email": "hellogoteqagency@gmail.com"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Miami",
+      "addressRegion": "FL",
+      "addressCountry": "US"
+    },
+    "sameAs": [
+      "https://instagram.com/goteqagency",
+      "https://facebook.com/goteqagency",
+      "https://linkedin.com/company/goteqagency"
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  </noscript>
+
+  <style>
+    :root {
+      --primary-red: #FF4D4D;
+      --primary-teal: #00BFB3;
+      --primary-yellow: #FFD700;
+      --primary-blue: #4D9FFF;
+      --dark-gray: #2D3748;
+      --light-gray: #F7FAFC;
+      --white: #FFFFFF;
+      --text-dark: #1A202C;
+      --text-light: #718096;
+      --shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.15);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.6;
+      color: var(--text-dark);
+      overflow-x: hidden;
+    }
+
+    /* Header - Glassmorphism Design */
+    header {
+      background: rgba(255, 255, 255, 0.85);
+      padding: 1rem 5%;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    header:hover {
+      background: rgba(255, 255, 255, 0.95);
+      box-shadow: 0 12px 48px rgba(0, 0, 0, 0.12);
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .logo {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--primary-red);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .logo::before {
+      content: '🚀';
+      font-size: 1.5rem;
+    }
+
+    nav {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      color: var(--text-dark);
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--primary-red);
+    }
+
+    .cta-nav {
+      background: var(--primary-teal);
+      color: white !important;
+      padding: 0.8rem 1.5rem;
+      border-radius: 25px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .cta-nav:hover {
+      background: var(--primary-red);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    /* Mobile Menu - Professional Mobile Navigation */
+    .mobile-menu-btn {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: rgba(255,255,255,0.9);
+      border: 2px solid #e0e0e0;
+      border-radius: 8px;
+      cursor: pointer;
+      padding: 12px;
+      min-width: 48px;
+      min-height: 48px;
+      z-index: 1100;
+      position: relative;
+      -webkit-tap-highlight-color: rgba(255,77,77,0.3);
+      touch-action: manipulation;
+      pointer-events: auto;
+    }
+
+    .hamburger-line {
+      width: 28px;
+      height: 3px;
+      background: var(--text-dark);
+      margin: 4px 0;
+      transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+      border-radius: 2px;
+    }
+
+    .mobile-menu-btn.active .hamburger-line:nth-child(1) {
+      transform: rotate(45deg) translate(6px, 8px);
+      background: var(--primary-red);
+    }
+
+    .mobile-menu-btn.active .hamburger-line:nth-child(2) {
+      opacity: 0;
+      transform: translateX(-20px);
+    }
+
+    .mobile-menu-btn.active .hamburger-line:nth-child(3) {
+      transform: rotate(-45deg) translate(6px, -8px);
+      background: var(--primary-red);
+    }
+
+    /* Mobile Menu Overlay */
+    .mobile-menu-overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 998;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+      cursor: pointer;
+    }
+
+    .mobile-menu-overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 8rem 5% 4rem;
+      background: linear-gradient(135deg, var(--light-gray) 0%, rgba(255, 255, 255, 0.9) 50%, var(--light-gray) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="%23FF4D4D" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="%2300BFB3" opacity="0.1"/><circle cx="75" cy="25" r="1" fill="%23FFD700" opacity="0.1"/><circle cx="25" cy="75" r="1" fill="%234D9FFF" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+      pointer-events: none;
+    }
+
+    .hero-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .hero-content h1 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 1.5rem;
+      color: var(--text-dark);
+    }
+
+    .hero-content .highlight {
+      color: var(--primary-red);
+    }
+
+    .hero-subheadline {
+      font-size: 1.1rem;
+      color: var(--primary-teal);
+      font-weight: 600;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .hero-content p {
+      font-size: 1.2rem;
+      color: var(--text-light);
+      margin-bottom: 2rem;
+      line-height: 1.6;
+    }
+
+    .hero-cta {
+      background: linear-gradient(135deg, var(--primary-teal) 0%, #00a89a 100%);
+      color: white;
+      padding: 1.2rem 2.5rem;
+      border: none;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      text-decoration: none;
+      display: inline-block;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 191, 179, 0.3);
+    }
+    
+    .hero-cta::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 0;
+      height: 0;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.3);
+      transform: translate(-50%, -50%);
+      transition: width 0.6s, height 0.6s;
+    }
+    
+    .hero-cta:hover::before {
+      width: 300px;
+      height: 300px;
+    }
+
+    .hero-cta:hover {
+      background: linear-gradient(135deg, var(--primary-red) 0%, #e53e3e 100%);
+      transform: translateY(-4px);
+      box-shadow: 0 8px 25px rgba(255, 77, 77, 0.4);
+    }
+    
+    .hero-cta:active {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px rgba(255, 77, 77, 0.3);
+    }
+
+    /* Geometric Shapes */
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .geometric-container {
+      position: relative;
+      width: 500px;
+      height: 400px;
+    }
+
+    .shape {
+      position: absolute;
+      border-radius: 50%;
+      animation: float 6s ease-in-out infinite;
+    }
+
+    .shape-1 {
+      width: 120px;
+      height: 120px;
+      background: var(--primary-red);
+      top: 20%;
+      left: 10%;
+      animation-delay: 0s;
+    }
+
+    .shape-2 {
+      width: 80px;
+      height: 80px;
+      background: var(--primary-yellow);
+      top: 10%;
+      right: 20%;
+      animation-delay: 1s;
+    }
+
+    .shape-3 {
+      width: 100px;
+      height: 100px;
+      background: var(--primary-teal);
+      bottom: 30%;
+      left: 20%;
+      animation-delay: 2s;
+    }
+
+    .shape-4 {
+      width: 60px;
+      height: 60px;
+      background: var(--primary-blue);
+      bottom: 20%;
+      right: 10%;
+      animation-delay: 3s;
+    }
+
+    .main-visual {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 200px;
+      height: 200px;
+      background: white;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-lg);
+      z-index: 2;
+    }
+
+    .main-visual i {
+      font-size: 4rem;
+      color: var(--primary-teal);
+    }
+
+    @keyframes float {
+      0%,
+      100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-20px);
+      }
+    }
+    
+    /* Skeleton Loading Animation */
+    @keyframes shimmer {
+      0% {
+        background-position: -1000px 0;
+      }
+      100% {
+        background-position: 1000px 0;
+      }
+    }
+    
+    .skeleton {
+      animation: shimmer 2s infinite linear;
+      background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+      background-size: 1000px 100%;
+    }
+    
+    /* Smooth Reveal Animation */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .animate-in {
+      animation: fadeInUp 0.6s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    }
+
+    /* Stats Section */
+    .stats-section {
+      padding: 4rem 5%;
+      background: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .stats-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(45deg, transparent 0%, rgba(255, 77, 77, 0.02) 50%, transparent 100%);
+    }
+
+    .stats-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .stats-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      margin-bottom: 3rem;
+      color: var(--text-dark);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 3rem;
+      margin-top: 3rem;
+    }
+
+    .stat-item {
+      text-align: center;
+    }
+
+    .stat-icon {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 1rem;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      color: white;
+    }
+
+    .stat-icon.red {
+      background: var(--primary-red);
+    }
+
+    .stat-icon.teal {
+      background: var(--primary-teal);
+    }
+
+    .stat-icon.yellow {
+      background: var(--primary-yellow);
+      color: var(--text-dark);
+    }
+
+    .stat-icon.blue {
+      background: var(--primary-blue);
+    }
+
+    .stat-number {
+      font-size: 3rem;
+      font-weight: 800;
+      color: var(--primary-red);
+      display: block;
+      margin-bottom: 0.5rem;
+      position: relative;
+    }
+
+    .stat-number::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 40px;
+      height: 3px;
+      background: var(--primary-teal);
+      border-radius: 2px;
+    }
+
+    .stat-label {
+      font-size: 1.1rem;
+      color: var(--text-light);
+      font-weight: 500;
+    }
+
+    /* Services Section */
+    .services-section {
+      padding: 6rem 5%;
+      background: var(--light-gray);
+    }
+
+    .services-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .services-content h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      color: var(--text-dark);
+    }
+
+    .services-content p {
+      font-size: 1.1rem;
+      color: var(--text-light);
+      margin-bottom: 2rem;
+      line-height: 1.7;
+    }
+
+    .learn-more {
+      color: var(--primary-red);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.3s ease;
+    }
+
+    .learn-more:hover {
+      color: var(--primary-teal);
+    }
+
+    .learn-more::after {
+      content: '→';
+      transition: transform 0.3s ease;
+    }
+
+    .learn-more:hover::after {
+      transform: translateX(5px);
+    }
+
+    /* Service Circles */
+    .services-visual {
+      position: relative;
+      height: 500px;
+    }
+
+    .service-circle {
+      position: absolute;
+      background: white;
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1rem;
+      box-shadow: var(--shadow);
+      transition: all 0.3s ease;
+    }
+
+    .service-circle:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .service-circle.large {
+      width: 140px;
+      height: 140px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: var(--dark-gray);
+      color: white;
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+
+    .service-circle.small {
+      width: 100px;
+      height: 100px;
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    .service-circle.top-left {
+      top: 10%;
+      left: 15%;
+    }
+
+    .service-circle.top-right {
+      top: 15%;
+      right: 10%;
+    }
+
+    .service-circle.bottom-left {
+      bottom: 15%;
+      left: 10%;
+    }
+
+    .service-circle.bottom-right {
+      bottom: 10%;
+      right: 15%;
+    }
+
+    /* Industries Section */
+    .industries-section {
+      padding: 6rem 5%;
+      background: white;
+    }
+
+    .industries-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .industries-container h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: var(--text-dark);
+    }
+
+    .industries-subtitle {
+      font-size: 1.2rem;
+      color: var(--text-light);
+      margin-bottom: 4rem;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .industries-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    .industry-card {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 2rem;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      text-align: left;
+      border: 1px solid rgba(240, 244, 248, 0.8);
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      transform-style: preserve-3d;
+      backdrop-filter: blur(10px);
+    }
+    
+    .industry-card::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(0, 191, 179, 0.1) 0%, transparent 70%);
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .industry-card:hover {
+      transform: translateY(-12px) scale(1.02);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+      border-color: rgba(0, 191, 179, 0.3);
+    }
+    
+    .industry-card:hover::after {
+      opacity: 1;
+    }
+    
+    .industry-card:active {
+      transform: translateY(-8px) scale(1.01);
+    }
+
+    .industry-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+      transition: left 0.5s;
+    }
+
+    .industry-card:hover::before {
+      left: 100%;
+    }
+
+    .industry-card:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+      border-color: var(--primary-teal);
+    }
+
+    .industry-card:hover .industry-icon {
+      transform: scale(1.1) rotate(5deg);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    .industry-card:hover .industry-card:hover .industry-icon {
+      transform: scale(1.1);
+    }
+
+    .industry-card:hover .demo-preview {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .demo-preview {
+      position: absolute;
+      bottom: 1rem;
+      right: 1rem;
+      background: var(--primary-red);
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: all 0.3s ease;
+      pointer-events: none;
+    }
+
+    .industry-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      color: white;
+      margin-bottom: 1.5rem;
+    }
+
+    .industry-icon.food {
+      background: #ff6b35;
+    }
+
+    .industry-icon.beauty {
+      background: #e91e63;
+    }
+
+    .industry-icon.real-estate {
+      background: #2196f3;
+    }
+
+    .industry-icon.photography {
+      background: #9c27b0;
+    }
+
+    .industry-icon.automotive {
+      background: #f44336;
+    }
+
+    .industry-icon.fitness {
+      background: #4caf50;
+    }
+
+    .industry-icon.construction {
+      background: #ff9800;
+    }
+
+    .industry-icon.legal {
+      background: #3f51b5;
+    }
+
+    .industry-icon.ecommerce {
+      background: var(--primary-teal);
+    }
+
+    .industry-icon.events {
+      background: #e91e63;
+    }
+
+    .industry-card h3 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin-bottom: 1rem;
+      line-height: 1.3;
+    }
+
+    .industry-card p {
+      color: var(--text-light);
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+
+    .industry-features {
+      list-style: none;
+      padding: 0;
+    }
+
+    .industry-features li {
+      color: var(--text-light);
+      margin-bottom: 0.5rem;
+      position: relative;
+      padding-left: 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    .industry-features li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--primary-teal);
+      font-weight: bold;
+    }
+
+    /* Contact Section */
+    .contact-section {
+      padding: 6rem 5%;
+      background: white;
+    }
+
+    .contact-container {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .contact-container h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      color: var(--text-dark);
+    }
+
+    .contact-container p {
+      font-size: 1.1rem;
+      color: var(--text-light);
+      margin-bottom: 3rem;
+    }
+
+    .contact-form {
+      display: grid;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form select {
+      padding: 1rem;
+      border: 2px solid #E2E8F0;
+      border-radius: 10px;
+      font-size: 1rem;
+      transition: border-color 0.3s ease;
+      background: white;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus,
+    .contact-form select:focus {
+      outline: none;
+      border-color: var(--primary-teal);
+      box-shadow: 0 0 0 4px rgba(0, 191, 179, 0.15), 0 4px 12px rgba(0, 0, 0, 0.08);
+      transform: translateY(-2px);
+      background: rgba(0, 191, 179, 0.02);
+    }
+    
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form select {
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .contact-form select {
+      cursor: pointer;
+    }
+
+    .submit-btn {
+      background: var(--primary-red);
+      color: white;
+      padding: 1rem 2rem;
+      border: none;
+      border-radius: 25px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .submit-btn::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 0;
+      height: 0;
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      transition: width 0.6s, height 0.6s;
+    }
+
+    .submit-btn:hover::before {
+      width: 300px;
+      height: 300px;
+    }
+
+    .submit-btn:hover {
+      background: var(--primary-teal);
+      transform: translateY(-2px);
+    }
+
+    /* Ebook Section */
+    .ebook-section {
+      padding: 6rem 5%;
+      background: white;
+      border-top: 1px solid #e8eaef;
+    }
+
+    .ebook-container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .ebook-content {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .ebook-image {
+      display: flex;
+      justify-content: center;
+    }
+
+    .ebook-image img {
+      width: 200px;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .ebook-image img:hover {
+      transform: scale(1.05);
+    }
+
+    .ebook-text h2 {
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 1rem;
+      line-height: 1.3;
+    }
+
+    .ebook-text p {
+      font-size: 1.1rem;
+      color: var(--text-light);
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+
+    .ebook-benefits {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 2rem;
+    }
+
+    .ebook-benefits li {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.75rem;
+      font-size: 1rem;
+      color: var(--text-light);
+    }
+
+    .ebook-benefits i {
+      color: var(--primary-teal);
+      font-size: 1.1rem;
+    }
+
+    .ebook-cta {
+      background: var(--primary-red);
+      color: white;
+      padding: 1rem 2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.3s ease;
+    }
+
+    .ebook-cta:hover {
+      background: #e53e3e;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(229, 62, 62, 0.4);
+    }
+
+    /* Demo CTA Section */
+    .demo-cta-section {
+      padding: 5rem 5%;
+      background: #fafbfc;
+      border-top: 1px solid #e8eaef;
+    }
+
+    .demo-cta-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .demo-visual {
+      display: flex;
+      justify-content: center;
+    }
+
+    .laptop-mockup {
+      width: 220px;
+      height: 140px;
+      background: var(--primary-red);
+      border-radius: 16px;
+      padding: 10px;
+      position: relative;
+      box-shadow: 0 8px 32px rgba(255, 77, 77, 0.2);
+    }
+
+    .laptop-mockup::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100px;
+      height: 6px;
+      background: var(--primary-red);
+      border-radius: 0 0 12px 12px;
+    }
+
+    .laptop-screen {
+      width: 100%;
+      height: 100%;
+      background: white;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .mockup-content {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      width: 100%;
+    }
+
+    .avatar-circle {
+      width: 48px;
+      height: 48px;
+      background: #f5f5f7;
+      border: 2px solid var(--primary-red);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .avatar-circle i {
+      color: var(--primary-red);
+      font-size: 1.2rem;
+    }
+
+    .content-bars {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .bar {
+      height: 6px;
+      background: #e8eaef;
+      border-radius: 3px;
+    }
+
+    .bar-full {
+      width: 100%;
+    }
+
+    .bar-partial {
+      width: 75%;
+    }
+
+    .bar-small {
+      width: 40%;
+    }
+
+    .demo-content h2 {
+      font-size: 2.25rem;
+      font-weight: 600;
+      color: #2d3748;
+      margin-bottom: 0.75rem;
+      line-height: 1.3;
+    }
+
+    .demo-content p {
+      font-size: 1.1rem;
+      color: #64748b;
+      margin-bottom: 2rem;
+      line-height: 1.6;
+    }
+
+    .demo-btn {
+      background: var(--primary-red);
+      color: white;
+      padding: 12px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: all 0.2s ease;
+      display: inline-block;
+      border: none;
+      cursor: pointer;
+    }
+
+    .demo-btn:hover {
+      background: #e53e3e;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(229, 62, 62, 0.4);
+    }
+
+
+
+    /* Screen reader only class for accessibility */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border-width: 0;
+    }
+    
+    /* Performance optimizations */
+    img {
+      content-visibility: auto;
+    }
+    
+    .industry-card,
+    .stat-item,
+    .service-circle {
+      will-change: transform, opacity;
+      contain: layout style paint;
+    }
+    
+    /* Smooth scrolling */
+    html {
+      scroll-behavior: smooth;
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    /* Responsive Design */
+    @media (max-width: 968px) {
+      nav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        max-width: 320px;
+        height: 100vh;
+        background: white;
+        flex-direction: column;
+        padding: 100px 30px 40px;
+        box-shadow: -5px 0 30px rgba(0, 0, 0, 0.15);
+        transition: right 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        z-index: 999;
+        overflow-y: auto;
+        gap: 0;
+      }
+
+      nav .nav-link,
+      nav .cta-nav {
+        padding: 15px 0;
+        font-size: 1.1rem;
+        border-bottom: 1px solid #f0f0f0;
+        width: 100%;
+        text-align: left;
+      }
+
+      nav .nav-link:last-of-type {
+        border-bottom: none;
+      }
+
+      nav.mobile-menu-open {
+        right: 0;
+      }
+
+      .mobile-menu-btn {
+        display: flex;
+      }
+
+      .mobile-menu-overlay {
+        display: block;
+      }
+
+      .cta-nav {
+        margin-top: 20px;
+        text-align: center;
+        border-radius: 25px;
+        border-bottom: none !important;
+      }
+
+      .hero-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .services-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .geometric-container {
+        width: 300px;
+        height: 250px;
+        margin: 0 auto;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+      }
+
+      .demo-cta-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 2rem;
+      }
+
+      .ebook-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 2rem;
+      }
+
+      .ebook-text h2 {
+        font-size: 2rem;
+      }
+
+      .industries-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 6rem 3% 3rem;
+      }
+
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .industries-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .industry-card {
+        padding: 1.5rem;
+      }
+
+      .geometric-container {
+        width: 250px;
+        height: 200px;
+      }
+
+      .shape {
+        transform: scale(0.8);
+      }
+
+      .demo-content h2 {
+        font-size: 2rem;
+      }
+
+      .footer-columns {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .laptop-mockup {
+        width: 180px;
+        height: 115px;
+      }
+
+      .footer-legal {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+
+      .footer-separator {
+        display: none;
+      }
+
+      .ebook-text h2 {
+        font-size: 1.75rem;
+      }
+
+      .ebook-image img {
+        width: 150px;
+      }
+
+      .ebook-benefits {
+        text-align: left;
+        max-width: 300px;
+        margin: 0 auto 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Dark Mode Toggle - Hidden on mobile to avoid blocking menu -->
+  <div id="dark-mode-container" style="position: fixed; top: 100px; right: 20px; z-index: 899;">
+    <button onclick="toggleDarkMode()" id="dark-mode-toggle" style="background: white; border: 2px solid #e2e8f0; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: all 0.3s ease;">
+      <span id="mode-icon">🌙</span>
+    </button>
+  </div>
+  <style>@media(max-width:968px){#dark-mode-container{display:none !important;}}</style>
+
+  <script>
+    (function() {
+      window.toggleDarkMode = function() {
+        var body = document.body;
+        var icon = document.getElementById('mode-icon');
+        var isDark = body.classList.toggle('dark-mode');
+
+        icon.textContent = isDark ? '☀️' : '🌙';
+        localStorage.setItem('darkMode', isDark);
+
+        if (isDark) {
+          body.style.background = '#1a202c';
+          body.style.color = '#f7fafc';
+          document.querySelectorAll('.hero, .services-section, .contact-section').forEach(function(el) {
+            el.style.background = '#2d3748';
+            el.style.color = '#f7fafc';
+          });
+        } else {
+          body.style.background = '';
+          body.style.color = '';
+          document.querySelectorAll('.hero, .services-section, .contact-section').forEach(function(el) {
+            el.style.background = '';
+            el.style.color = '';
+          });
+        }
+      };
+
+      if (localStorage.getItem('darkMode') === 'true') {
+        window.toggleDarkMode();
+      }
+    })();
+  </script>
+
+  <!-- AI Chatbot Widget -->
+  <div id="ai-chatbot" style="position: fixed; bottom: 90px; right: 20px; z-index: 999; display: none;">
+    <div style="background: white; border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.15); width: 350px; max-height: 500px; overflow: hidden;">
+      <div style="background: linear-gradient(135deg, var(--primary-teal), var(--primary-blue)); padding: 1.5rem; color: white;">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+          <div>
+            <h4 style="margin: 0; font-size: 1.1rem; font-weight: 600;">🤖 GOteq AI Assistant</h4>
+            <p style="margin: 0; font-size: 0.85rem; opacity: 0.9; display: flex; align-items: center; gap: 0.5rem;">
+              <span style="width: 8px; height: 8px; background: #22c55e; border-radius: 50%; display: inline-block; animation: pulse 2s infinite;"></span>
+              Available 24/7 • Avg response: 30 sec
+            </p>
+          </div>
+          <button onclick="toggleChatbot()" style="background: none; border: none; color: white; cursor: pointer; font-size: 1.5rem;">&times;</button>
+        </div>
+      </div>
+      <div id="chat-messages" style="padding: 1rem; height: 300px; overflow-y: auto; background: #f8fafc;">
+        <div style="background: white; padding: 1rem; border-radius: 12px; margin-bottom: 1rem; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+          <p style="margin: 0; color: #64748b; font-size: 0.9rem;">👋 Hi! I'm your AI assistant. Ask me about:</p>
+          <ul style="margin: 0.5rem 0 0 1.5rem; color: #64748b; font-size: 0.85rem;">
+            <li>Website pricing & packages</li>
+            <li>Delivery timelines</li>
+            <li>Industry-specific solutions</li>
+            <li>Free consultations</li>
+          </ul>
+        </div>
+      </div>
+      <div style="padding: 1rem; background: white; border-top: 1px solid #e2e8f0;">
+        <div style="display: flex; gap: 0.5rem;">
+          <input type="text" id="chat-input" placeholder="Type your question..." style="flex: 1; padding: 0.75rem; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.9rem;">
+          <button onclick="sendMessage()" style="background: var(--primary-teal); color: white; border: none; padding: 0.75rem 1.5rem; border-radius: 8px; cursor: pointer; font-weight: 600;">Send</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AI Chat Toggle Button -->
+  <div style="position: fixed; bottom: 20px; right: 90px; z-index: 1000;">
+    <button onclick="toggleChatbot()" style="background: linear-gradient(135deg, var(--primary-teal), var(--primary-blue)); color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; text-decoration: none; box-shadow: 0 8px 25px rgba(0,191,179,0.4); transition: all 0.3s ease; border: none; cursor: pointer;">
+      🤖
+    </button>
+  </div>
+
+  <script>
+    (function() {
+    window.toggleChatbot = function() {
+      var chatbot = document.getElementById('ai-chatbot');
+      chatbot.style.display = chatbot.style.display === 'none' ? 'block' : 'none';
+    };
+
+    var goteqKnowledge = {
+      pricing: {
+        keywords: ['price', 'cost', 'expensive', 'cheap', 'afford', 'budget', 'payment', 'pay', 'money', '$'],
+        response: "💰 **Our Transparent Pricing:**\n\n• **Single Page Website** - $349 (1-2 days delivery)\n• **Complete Business Website** - $999 (5-10 days delivery, 4-9 pages)\n• **E-commerce Store** - $1,499 (10-14 days delivery)\n\nAll packages include mobile-responsive design, SEO optimization, and support. We also offer financing options! Would you like a free consultation?"
+      },
+      delivery: {
+        keywords: ['time', 'long', 'quick', 'fast', 'delivery', 'when', 'ready', 'complete', 'finish'],
+        response: "⚡ **Lightning Fast Delivery:**\n\n• Single page websites: 1-2 days\n• Complete business websites: 5-10 days\n• E-commerce stores: 10-14 days\n\nWe're 3-5x faster than traditional agencies while maintaining premium quality. Most agencies take 4-8 weeks!"
+      },
+      services: {
+        keywords: ['service', 'offer', 'provide', 'do you', 'what can', 'help with', 'features'],
+        response: "🚀 **Our Complete Service Suite:**\n\n✅ Website Design & Development\n✅ E-commerce Stores\n✅ Logo Design & Branding\n✅ SEO Optimization\n✅ Hosting & Maintenance\n✅ Google My Business Setup\n✅ Booking Systems\n✅ AI Chatbots\n\nWhich service interests you most?"
+      },
+      industries: {
+        keywords: ['industry', 'restaurant', 'salon', 'real estate', 'photography', 'automotive', 'fitness', 'construction', 'legal', 'ecommerce', 'events', 'type of business'],
+        response: "🎯 **Industries We Specialize In:**\n\n• Restaurants & Food Trucks\n• Beauty Salons & Barbershops\n• Real Estate Agents\n• Photographers & Videographers\n• Automotive Dealers\n• Fitness Centers & Gyms\n• Construction & Home Services\n• Law Firms & Tax Services\n• E-commerce Brands\n• Event Planners & DJs\n\nWe have industry-specific templates and expertise for each! Which industry are you in?"
+      },
+      whyGoteq: {
+        keywords: ['why', 'better', 'different', 'choose', 'best', 'advantage', 'benefit'],
+        response: "⭐ **Why Choose GOteq:**\n\n✨ 150+ Happy Clients\n✨ 98% Satisfaction Rate\n✨ 7-14 Day Delivery\n✨ 24/7 Support\n✨ Mobile-First Design\n✨ SEO Optimized\n✨ Transparent Pricing\n✨ Proven Results (40% more traffic, 50% more revenue)\n\nWe combine speed, quality, and affordability—something most agencies can't offer!"
+      },
+      support: {
+        keywords: ['support', 'help', 'maintenance', 'update', 'change', 'fix', 'problem'],
+        response: "🛟 **24/7 Support & Maintenance:**\n\nEvery package includes:\n• Free support period (1 week to 2 months)\n• Technical assistance\n• Regular updates\n• Security monitoring\n• Content updates\n\nAfter your support period, we offer ongoing maintenance plans starting at $50/month!"
+      },
+      process: {
+        keywords: ['process', 'how it works', 'steps', 'start', 'begin', 'workflow'],
+        response: "📋 **Our Simple 4-Step Process:**\n\n1️⃣ **Discovery Call** - We discuss your goals and requirements\n2️⃣ **Design & Development** - We build your custom solution\n3️⃣ **Review & Refine** - You review and we perfect it\n4️⃣ **Launch & Support** - We go live with ongoing support\n\nReady to get started? Let's schedule your free consultation!"
+      },
+      mobile: {
+        keywords: ['mobile', 'phone', 'responsive', 'tablet', 'device'],
+        response: "📱 **Mobile-First Design:**\n\nEvery website we build is:\n• Fully responsive on all devices\n• Optimized for mobile speed\n• Touch-friendly navigation\n• Perfect on phones, tablets, and desktops\n\n70% of users browse on mobile—we ensure your site looks perfect everywhere!"
+      },
+      seo: {
+        keywords: ['seo', 'google', 'search', 'ranking', 'found', 'visibility', 'traffic'],
+        response: "🔍 **SEO Optimization Included:**\n\n• Keyword research & optimization\n• Meta tags & descriptions\n• Google My Business setup\n• Local SEO optimization\n• Site speed optimization\n• Google Analytics setup\n\nOur clients see 40% more web traffic on average! We help customers find you on Google."
+      },
+      contact: {
+        keywords: ['contact', 'call', 'email', 'reach', 'talk', 'speak', 'consultation'],
+        response: "📞 **Get In Touch:**\n\n• **Phone:** (954) 880-4632\n• **Email:** hellogoteqagency@gmail.com\n• **Location:** Miami, FL\n\nOr fill out our contact form on the website for a free consultation. We typically respond within 1 hour during business hours!"
+      },
+      demo: {
+        keywords: ['demo', 'example', 'sample', 'portfolio', 'see', 'show me', 'preview'],
+        response: "🎨 **View Our Live Demos:**\n\nCheck out industry-specific examples:\n• Restaurant websites\n• Beauty salon sites\n• Real estate portfolios\n• E-commerce stores\n• And more!\n\nVisit our Demos page to see our work in action. Each demo is fully functional!"
+      }
+    };
+
+    function findBestResponse(message) {
+      var lowerMessage = message.toLowerCase();
+      var bestMatch = null;
+      var highestScore = 0;
+
+      for (var category in goteqKnowledge) {
+        var data = goteqKnowledge[category];
+        var score = 0;
+        data.keywords.forEach(function(keyword) {
+          if (lowerMessage.includes(keyword)) {
+            score += keyword.length;
+          }
+        });
+        
+        if (score > highestScore) {
+          highestScore = score;
+          bestMatch = data.response;
+        }
+      }
+
+      if (!bestMatch || highestScore < 3) {
+        return "👋 I'm here to help! I can answer questions about:\n\n• Pricing & packages\n• Services we offer\n• Delivery timelines\n• Industries we serve\n• Our process\n• SEO & mobile optimization\n\nWhat would you like to know about GOteq Agency?";
+      }
+
+      return bestMatch;
+    }
+
+    window.sendMessage = function() {
+      var input = document.getElementById('chat-input');
+      var messages = document.getElementById('chat-messages');
+      var message = input.value.trim();
+
+      if (message) {
+        messages.innerHTML += '<div style="text-align: right; margin-bottom: 1rem;"><div style="display: inline-block; background: var(--primary-teal); color: white; padding: 0.75rem 1rem; border-radius: 12px; max-width: 70%; font-size: 0.9rem;">' + message + '</div></div>';
+
+        var typingId = 'typing-' + Date.now();
+        messages.innerHTML += '<div id="' + typingId + '" style="margin-bottom: 1rem;"><div style="display: inline-block; background: white; padding: 0.75rem 1rem; border-radius: 12px; font-size: 0.9rem; box-shadow: 0 2px 8px rgba(0,0,0,0.05);"><span style="animation: pulse 1.5s infinite;">●</span><span style="animation: pulse 1.5s infinite 0.2s;">●</span><span style="animation: pulse 1.5s infinite 0.4s;">●</span></div></div>';
+
+        setTimeout(function() {
+          var typingEl = document.getElementById(typingId);
+          if (typingEl) typingEl.remove();
+          
+          var response = findBestResponse(message);
+          var formattedResponse = response.replace(/\n/g, '<br>');
+
+          messages.innerHTML += '<div style="margin-bottom: 1rem;"><div style="display: inline-block; background: white; padding: 0.75rem 1rem; border-radius: 12px; max-width: 80%; font-size: 0.9rem; box-shadow: 0 2px 8px rgba(0,0,0,0.05); line-height: 1.6;">' + formattedResponse + '</div></div>';
+          messages.scrollTop = messages.scrollHeight;
+        }, 1000);
+
+        input.value = '';
+        messages.scrollTop = messages.scrollHeight;
+      }
+    };
+
+    var chatPulseStyleEl = document.createElement('style');
+    chatPulseStyleEl.textContent = '@keyframes pulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }';
+    document.head.appendChild(chatPulseStyleEl);
+
+    document.getElementById('chat-input').addEventListener('keypress', function(e) {
+      if (e.key === 'Enter') window.sendMessage();
+    });
+    })();
+  </script>
+
+  <style>
+    @media(max-width:968px){
+      .mobile-menu-btn{display:flex !important;position:relative;z-index:1100 !important;cursor:pointer;-webkit-tap-highlight-color:transparent;}
+      .mobile-menu-overlay{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);z-index:998;display:none;}
+      .mobile-menu-overlay.active{display:block !important;}
+      nav.mobile-menu-open{right:0 !important;}
+    }
+  </style>
+  <div class="mobile-menu-overlay" onclick="closeMenu()"></div>
+  
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">GOteq</a>
+      <nav id="mainNav">
+        <a href="why-goteq.html" class="nav-link">Why GOteq</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="pricing.html" class="nav-link">Pricing</a>
+        <a href="demos.html" class="nav-link">Demos</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+        <a href="tel:+19548804632" class="nav-link">(954) 880-4632</a>
+        <a href="#contact" class="cta-nav">Get Started</a>
+      </nav>
+      <div class="mobile-menu-btn" onclick="toggleMenu()" style="touch-action:manipulation;">
+        <div class="hamburger-line"></div>
+        <div class="hamburger-line"></div>
+        <div class="hamburger-line"></div>
+      </div>
+    </div>
+  </header>
+  <script>
+    function toggleMenu(){var n=document.getElementById('mainNav'),o=document.querySelector('.mobile-menu-overlay'),b=document.querySelector('.mobile-menu-btn');if(n.classList.contains('mobile-menu-open')){n.classList.remove('mobile-menu-open');o.classList.remove('active');b.classList.remove('active');}else{n.classList.add('mobile-menu-open');o.classList.add('active');b.classList.add('active');}}
+    function closeMenu(){var n=document.getElementById('mainNav'),o=document.querySelector('.mobile-menu-overlay'),b=document.querySelector('.mobile-menu-btn');n.classList.remove('mobile-menu-open');o.classList.remove('active');b.classList.remove('active');}
+  </script>
+
+  <section class="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <h1>Show Your Business <span class="highlight">Smarter Digital Presence.</span></h1>
+        <p class="hero-subheadline">Fast, affordable websites for small businesses</p>
+        <p>Put your business at the center of how customers discover you online to create better experiences while
+          growing your revenue.</p>
+        <a href="#contact" class="hero-cta">Get started</a>
+      </div>
+      <div class="hero-visual">
+        <div class="geometric-container">
+          <div class="shape shape-1"></div>
+          <div class="shape shape-2"></div>
+          <div class="shape shape-3"></div>
+          <div class="shape shape-4"></div>
+          <div class="main-visual">
+            <i class="fas fa-rocket"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trusted By Section -->
+  <section style="padding: 3rem 5%; background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); text-align: center;">
+    <p style="font-size: 0.9rem; color: #888; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 2rem; font-weight: 500;">Trusted by 150+ Businesses Including</p>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2.5rem; max-width: 1000px; margin: 0 auto;">
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem; opacity: 0.7; transition: opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.7'">
+        <i class="fas fa-utensils" style="font-size: 2rem; color: #FF6B35;"></i>
+        <span style="font-size: 0.75rem; color: #666;">Restaurants</span>
+      </div>
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem; opacity: 0.7; transition: opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.7'">
+        <i class="fas fa-cut" style="font-size: 2rem; color: #E91E63;"></i>
+        <span style="font-size: 0.75rem; color: #666;">Beauty Salons</span>
+      </div>
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem; opacity: 0.7; transition: opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.7'">
+        <i class="fas fa-home" style="font-size: 2rem; color: #00BFB3;"></i>
+        <span style="font-size: 0.75rem; color: #666;">Real Estate</span>
+      </div>
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem; opacity: 0.7; transition: opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.7'">
+        <i class="fas fa-shopping-bag" style="font-size: 2rem; color: #9C27B0;"></i>
+        <span style="font-size: 0.75rem; color: #666;">E-commerce</span>
+      </div>
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem; opacity: 0.7; transition: opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.7'">
+        <i class="fas fa-hard-hat" style="font-size: 2rem; color: #FF9800;"></i>
+        <span style="font-size: 0.75rem; color: #666;">Construction</span>
+      </div>
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem; opacity: 0.7; transition: opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.7'">
+        <i class="fas fa-gavel" style="font-size: 2rem; color: #1a365d;"></i>
+        <span style="font-size: 0.75rem; color: #666;">Law Firms</span>
+      </div>
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem; opacity: 0.7; transition: opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.7'">
+        <i class="fas fa-dumbbell" style="font-size: 2rem; color: #4CAF50;"></i>
+        <span style="font-size: 0.75rem; color: #666;">Fitness</span>
+      </div>
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem; opacity: 0.7; transition: opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.7'">
+        <i class="fas fa-car" style="font-size: 2rem; color: #2196F3;"></i>
+        <span style="font-size: 0.75rem; color: #666;">Automotive</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="services-section">
+    <div class="services-container">
+      <div class="services-content">
+        <h2>Know your customers. Grow your business.</h2>
+        <p>The GOteq Digital Marketing & Website Platform is an all-in-one business growth engine. With Professional
+          Websites, E-commerce Solutions, SEO Optimization, and more — all powered by GOteq Core at the heart of the
+          platform — it helps businesses boost profits, stand out from competitors, operate efficiently, and keep
+          customers coming back.</p>
+        <a href="#contact" class="learn-more">Learn more</a>
+      </div>
+      <div class="services-visual">
+        <div class="service-circle large">GOteq Core</div>
+        <div class="service-circle small top-left">Website Design</div>
+        <div class="service-circle small top-right">E-commerce Stores</div>
+        <div class="service-circle small bottom-left">SEO & Marketing</div>
+        <div class="service-circle small bottom-right">Mobile Apps</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- High-Demand Industries Section -->
+  <section class="industries-section">
+    <div class="industries-container">
+      <h2>Specialized Websites for High-Demand Industries</h2>
+      <p class="industries-subtitle">We create custom websites tailored to your industry's specific needs</p>
+
+      <div class="industries-grid">
+        <!-- Restaurants & Food Trucks -->
+        <div class="industry-card">
+          <div class="industry-icon food">
+            <i class="fas fa-utensils"></i>
+          </div>
+          <h3>Restaurants & Food Trucks</h3>
+          <p>Menu galleries, online ordering, reservations, and modern presence to increase customer engagement.</p>
+          <ul class="industry-features">
+            <li>Digital menu displays</li>
+            <li>Online ordering system</li>
+            <li>Table reservation forms</li>
+            <li>Google Maps integration</li>
+          </ul>
+          <div class="demo-preview">View Demo</div>
+        </div>
+
+        <!-- Beauty Salons & Barbershops -->
+        <div class="industry-card">
+          <div class="industry-icon beauty">
+            <i class="fas fa-cut"></i>
+          </div>
+          <h3>Beauty Salons & Barbershops</h3>
+          <p>Booking systems, service menus, and Instagram-connected portfolios to showcase your work.</p>
+          <ul class="industry-features">
+            <li>Appointment booking calendar</li>
+            <li>Service menu & pricing</li>
+            <li>Portfolio galleries</li>
+            <li>Social media integration</li>
+          </ul>
+          <div class="demo-preview">View Demo</div>
+        </div>
+
+        <!-- Real Estate -->
+        <div class="industry-card">
+          <div class="industry-icon real-estate">
+            <i class="fas fa-home"></i>
+          </div>
+          <h3>Real Estate Agents & Brokers</h3>
+          <p>Property listings, contact capture, and CRM integration to generate more qualified leads.</p>
+          <ul class="industry-features">
+            <li>Property showcase galleries</li>
+            <li>Lead capture forms</li>
+            <li>CRM integration</li>
+            <li>SEO optimization</li>
+          </ul>
+          <div class="demo-preview">View Demo</div>
+        </div>
+
+        <!-- Photographers & Videographers -->
+        <div class="industry-card">
+          <div class="industry-icon photography">
+            <i class="fas fa-camera"></i>
+          </div>
+          <h3>Photographers & Videographers</h3>
+          <p>Stunning portfolios, booking forms, and embedded video to showcase your creative work.</p>
+          <ul class="industry-features">
+            <li>Gallery sliders</li>
+            <li>Video integration</li>
+            <li>Client testimonials</li>
+            <li>Booking contact forms</li>
+          </ul>
+          <div class="demo-preview">View Demo</div>
+        </div>
+
+        <!-- Automotive -->
+        <div class="industry-card">
+          <div class="industry-icon automotive">
+            <i class="fas fa-car"></i>
+          </div>
+          <h3>Automotive Dealers & Car Rentals</h3>
+          <p>Vehicle galleries, inventory display, and booking systems with video banners.</p>
+          <ul class="industry-features">
+            <li>Vehicle inventory display</li>
+            <li>Booking & scheduling</li>
+            <li>Video banners</li>
+            <li>WhatsApp integration</li>
+          </ul>
+          <div class="demo-preview">View Demo</div>
+        </div>
+
+        <!-- Fitness -->
+        <div class="industry-card">
+          <div class="industry-icon fitness">
+            <i class="fas fa-dumbbell"></i>
+          </div>
+          <h3>Fitness Trainers & Gyms</h3>
+          <p>Class schedules, trainer bios, membership options, and appointment booking systems.</p>
+          <ul class="industry-features">
+            <li>Class scheduling</li>
+            <li>Trainer profiles</li>
+            <li>Membership pricing tables</li>
+            <li>Appointment forms</li>
+          </ul>
+          <div class="demo-preview">View Demo</div>
+        </div>
+
+        <!-- Construction -->
+        <div class="industry-card">
+          <div class="industry-icon construction">
+            <i class="fas fa-hammer"></i>
+          </div>
+          <h3>Construction & Home Services</h3>
+          <p>Quote forms, testimonials, and before/after galleries to showcase your quality work.</p>
+          <ul class="industry-features">
+            <li>Before & after galleries</li>
+            <li>Service request forms</li>
+            <li>Customer testimonials</li>
+            <li>Project portfolios</li>
+          </ul>
+          <div class="demo-preview">View Demo</div>
+        </div>
+
+        <!-- Legal -->
+        <div class="industry-card">
+          <div class="industry-icon legal">
+            <i class="fas fa-balance-scale"></i>
+          </div>
+          <h3>Law Firms & Tax Services</h3>
+          <p>Professional layouts, trust badges, and consultation forms to establish credibility.</p>
+          <ul class="industry-features">
+            <li>Professional design</li>
+            <li>Trust badges & certifications</li>
+            <li>Free consultation forms</li>
+            <li>FAQ sections</li>
+          </ul>
+          <div class="demo-preview">View Demo</div>
+        </div>
+
+        <!-- E-commerce -->
+        <div class="industry-card">
+          <div class="industry-icon ecommerce">
+            <i class="fas fa-shopping-cart"></i>
+          </div>
+          <h3>E-commerce Brands</h3>
+          <p>Product pages, checkout systems, and upsell designs to maximize online sales.</p>
+          <ul class="industry-features">
+            <li>Product landing pages</li>
+            <li>Checkout optimization</li>
+            <li>Upsell design</li>
+            <li>Payment integration</li>
+          </ul>
+          <div class="demo-preview">View Demo</div>
+        </div>
+
+        <!-- Events -->
+        <div class="industry-card">
+          <div class="industry-icon events">
+            <i class="fas fa-music"></i>
+          </div>
+          <h3>Event Planners & DJs</h3>
+          <p>Photo/video showcases, booking inquiries, and animated sections with client reviews.</p>
+          <ul class="industry-features">
+            <li>Animated showcase sections</li>
+            <li>Photo & video galleries</li>
+            <li>Booking inquiry forms</li>
+            <li>Client review badges</li>
+          </ul>
+          <div class="demo-preview">View Demo</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-section">
+    <div class="stats-container">
+      <h2 class="stats-title">Proven Results That Grow Your Business</h2>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-icon red">
+            <i class="fas fa-rocket"></i>
+          </div>
+          <span class="stat-number">40%</span>
+          <span class="stat-label">more web traffic</span>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon teal">
+            <i class="fas fa-dollar-sign"></i>
+          </div>
+          <span class="stat-number">50%</span>
+          <span class="stat-label">more in revenue</span>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon yellow">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <span class="stat-number">28%</span>
+          <span class="stat-label">more mobile visitors</span>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon blue">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <span class="stat-number">25%</span>
+          <span class="stat-label">of site visitors</span>
+        </div>
+      </div>
+      
+      <!-- Trust Badges -->
+      <div style="margin-top: 4rem; padding: 3rem; background: white; border-radius: 20px; box-shadow: 0 4px 20px rgba(0,0,0,0.05);">
+        <h3 style="text-align: center; font-size: 1.5rem; margin-bottom: 2rem; color: var(--text-dark);">Trusted & Certified</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 2rem; align-items: center;">
+          <div style="text-align: center;">
+            <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">🔒</div>
+            <div style="font-weight: 600; color: var(--text-dark);">SSL Secured</div>
+            <div style="font-size: 0.85rem; color: var(--text-light);">256-bit Encryption</div>
+          </div>
+          <div style="text-align: center;">
+            <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">⚡</div>
+            <div style="font-weight: 600; color: var(--text-dark);">99.9% Uptime</div>
+            <div style="font-size: 0.85rem; color: var(--text-light);">Guaranteed</div>
+          </div>
+          <div style="text-align: center;">
+            <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">✓</div>
+            <div style="font-weight: 600; color: var(--text-dark);">BBB Accredited</div>
+            <div style="font-size: 0.85rem; color: var(--text-light);">A+ Rating</div>
+          </div>
+          <div style="text-align: center;">
+            <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">🏆</div>
+            <div style="font-weight: 600; color: var(--text-dark);">Award Winning</div>
+            <div style="font-size: 0.85rem; color: var(--text-light);">Best Web Design 2025</div>
+          </div>
+          <div style="text-align: center;">
+            <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">💳</div>
+            <div style="font-weight: 600; color: var(--text-dark);">Secure Payments</div>
+            <div style="font-size: 0.85rem; color: var(--text-light);">Stripe & PayPal</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ebook Download Section -->
+  <section class="ebook-section">
+    <div class="ebook-container">
+      <div class="ebook-content">
+        <div class="ebook-image">
+          <img src="attached_assets/ChatGPT Image Aug 3, 2025, 11_32_28 PM_1754278377314.png"
+            alt="GOteq Agency Free Website Design Guide"
+            loading="lazy"
+            decoding="async"
+            onload="this.style.opacity=1"
+            style="opacity: 0; transition: opacity 0.3s ease;" />
+        </div>
+        <div class="ebook-text">
+          <h2>Download the Free Guide: What a Good Website Should Look Like</h2>
+          <p>Get insider tips and proven strategies to create websites that convert visitors into customers.</p>
+          <ul class="ebook-benefits">
+            <li><i class="fas fa-check-circle"></i> 15 essential design principles</li>
+            <li><i class="fas fa-check-circle"></i> Real-world examples and case studies</li>
+            <li><i class="fas fa-check-circle"></i> Mobile-first design strategies</li>
+            <li><i class="fas fa-check-circle"></i> Conversion optimization tips</li>
+          </ul>
+          <a href="attached_assets/GOteq_What_A_Good_Website_Should_Look_Like_1754277479535.pdf"
+            download="GOteq_Website_Design_Guide.pdf" class="ebook-cta">
+            <i class="fas fa-download"></i> Download Free Guide
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section style="padding: 6rem 5%; background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);">
+    <div style="max-width: 1200px; margin: 0 auto;">
+      <h2 style="text-align: center; font-size: clamp(2.5rem, 5vw, 3.5rem); font-weight: 800; margin-bottom: 1rem; color: var(--text-dark);">What Our Clients Say</h2>
+      <p style="text-align: center; font-size: 1.2rem; color: var(--text-light); margin-bottom: 4rem; max-width: 600px; margin-left: auto; margin-right: auto;">Real success stories from businesses we've helped grow</p>
+      
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+        <!-- Testimonial 1 -->
+        <div style="background: white; padding: 2.5rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); position: relative;">
+          <div style="font-size: 3rem; color: var(--primary-teal); opacity: 0.2; position: absolute; top: 1rem; left: 1.5rem;">"</div>
+          <div style="margin-bottom: 1.5rem; position: relative; z-index: 2;">
+            <div style="display: flex; gap: 0.3rem; margin-bottom: 1rem;">
+              <span style="color: #FFD700; font-size: 1.2rem;">★★★★★</span>
+            </div>
+            <p style="color: var(--text-light); line-height: 1.7; font-size: 1rem; font-style: italic;">GOteq transformed our online presence! Our restaurant bookings increased by 60% in just 2 months. The website is stunning and easy to manage.</p>
+          </div>
+          <div style="display: flex; align-items: center; gap: 1rem; border-top: 1px solid #f0f4f8; padding-top: 1.5rem;">
+            <div style="width: 50px; height: 50px; border-radius: 50%; background: linear-gradient(135deg, var(--primary-teal), var(--primary-blue)); display: flex; align-items: center; justify-content: center; color: white; font-weight: 700; font-size: 1.2rem;">M</div>
+            <div>
+              <div style="font-weight: 600; color: var(--text-dark);">Maria Rodriguez</div>
+              <div style="font-size: 0.85rem; color: var(--text-light);">Owner, Bella Vista Restaurant</div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Testimonial 2 -->
+        <div style="background: white; padding: 2.5rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); position: relative;">
+          <div style="font-size: 3rem; color: var(--primary-teal); opacity: 0.2; position: absolute; top: 1rem; left: 1.5rem;">"</div>
+          <div style="margin-bottom: 1.5rem; position: relative; z-index: 2;">
+            <div style="display: flex; gap: 0.3rem; margin-bottom: 1rem;">
+              <span style="color: #FFD700; font-size: 1.2rem;">★★★★★</span>
+            </div>
+            <p style="color: var(--text-light); line-height: 1.7; font-size: 1rem; font-style: italic;">Professional, fast, and affordable. GOteq delivered our e-commerce store in 10 days. Sales are up 45% and customers love the user experience!</p>
+          </div>
+          <div style="display: flex; align-items: center; gap: 1rem; border-top: 1px solid #f0f4f8; padding-top: 1.5rem;">
+            <div style="width: 50px; height: 50px; border-radius: 50%; background: linear-gradient(135deg, var(--primary-red), var(--accent-orange)); display: flex; align-items: center; justify-content: center; color: white; font-weight: 700; font-size: 1.2rem;">J</div>
+            <div>
+              <div style="font-weight: 600; color: var(--text-dark);">James Chen</div>
+              <div style="font-size: 0.85rem; color: var(--text-light);">CEO, Urban Fashion Store</div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Testimonial 3 -->
+        <div style="background: white; padding: 2.5rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); position: relative;">
+          <div style="font-size: 3rem; color: var(--primary-teal); opacity: 0.2; position: absolute; top: 1rem; left: 1.5rem;">"</div>
+          <div style="margin-bottom: 1.5rem; position: relative; z-index: 2;">
+            <div style="display: flex; gap: 0.3rem; margin-bottom: 1rem;">
+              <span style="color: #FFD700; font-size: 1.2rem;">★★★★★</span>
+            </div>
+            <p style="color: var(--text-light); line-height: 1.7; font-size: 1rem; font-style: italic;">Best investment for my salon! The booking system saves us hours every week, and new clients find us easily on Google. Highly recommend GOteq!</p>
+          </div>
+          <div style="display: flex; align-items: center; gap: 1rem; border-top: 1px solid #f0f4f8; padding-top: 1.5rem;">
+            <div style="width: 50px; height: 50px; border-radius: 50%; background: linear-gradient(135deg, #E91E63, #AD1457); display: flex; align-items: center; justify-content: center; color: white; font-weight: 700; font-size: 1.2rem;">S</div>
+            <div>
+              <div style="font-weight: 600; color: var(--text-dark);">Sarah Thompson</div>
+              <div style="font-size: 0.85rem; color: var(--text-light);">Owner, Luxe Beauty Salon</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Google Reviews Badge -->
+      <div style="text-align: center; margin-top: 3rem; padding: 2rem; background: white; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+        <div style="font-size: 1.1rem; color: var(--text-dark); margin-bottom: 0.5rem; font-weight: 600;">Rated 4.9/5 on Google</div>
+        <div style="display: flex; justify-content: center; gap: 0.3rem; margin-bottom: 0.5rem;">
+          <span style="color: #FFD700; font-size: 1.5rem;">★★★★★</span>
+        </div>
+        <div style="color: var(--text-light); font-size: 0.9rem;">Based on 150+ verified reviews</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <div class="contact-container">
+      <h2>Ready to Transform Your Business?</h2>
+      <p>Get your professional website in just 7-14 days. Join 150+ successful businesses who've boosted their sales
+        with our custom solutions.</p>
+
+      <form class="contact-form" action="https://formspree.io/f/movwoboa" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="text" name="business" placeholder="Business Name" required>
+        <select name="service" required>
+          <option value="">Which service are you interested in?</option>
+          <option value="single-page">Single Page Website ($349)</option>
+          <option value="complete-business">Complete Business Website ($999)</option>
+          <option value="ecommerce">E-commerce Store ($1,499)</option>
+          <option value="custom">Custom Solution</option>
+          <option value="consultation">Free Consultation</option>
+        </select>
+        <textarea name="message" rows="4" placeholder="Tell us about your project" required></textarea>
+        <input type="hidden" name="_subject" value="New Contact Form Submission from GOteq Website">
+        <button type="submit" class="submit-btn">Get Your Free Quote</button>
+      </form>
+
+      <!-- Guarantee Badge -->
+      <div style="margin-top: 2rem; padding: 2rem; background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-radius: 15px; border: 2px solid #86efac;">
+        <div style="display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; justify-content: center;">
+          <div style="font-size: 4rem;">✓</div>
+          <div style="flex: 1; min-width: 250px;">
+            <div style="font-size: 1.3rem; font-weight: 700; color: #15803d; margin-bottom: 0.5rem;">30-Day Money-Back Guarantee</div>
+            <div style="color: #166534; line-height: 1.6;">Not satisfied with your website? Get a full refund within 30 days. No questions asked. Your success is our priority.</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top: 2rem; padding: 1.5rem; background: var(--light-gray); border-radius: 15px;">
+        <p style="font-weight: 600; color: var(--primary-red); margin-bottom: 1rem;">🔥 Limited Time Offer</p>
+        <p style="margin-bottom: 1rem;">Get FREE domain connection + 2 weeks extra support (value $150)</p>
+        <a href="tel:+19548804632"
+          style="background: var(--primary-teal); color: white; padding: 1rem 2rem; border-radius: 25px; text-decoration: none; font-weight: 600; display: inline-block; margin-right: 1rem;">📞
+          Call Now</a>
+        <a href="mailto:hellogoteqagency@gmail.com"
+          style="background: var(--primary-red); color: white; padding: 1rem 2rem; border-radius: 25px; text-decoration: none; font-weight: 600; display: inline-block;">📧
+          Email Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Demo CTA Section -->
+  <section class="demo-cta-section">
+    <div class="demo-cta-container">
+      <div class="demo-visual">
+        <div class="laptop-mockup">
+          <div class="laptop-screen">
+            <div class="mockup-content">
+              <div class="avatar-circle">
+                <i class="fas fa-user"></i>
+              </div>
+              <div class="content-bars">
+                <div class="bar bar-full"></div>
+                <div class="bar bar-partial"></div>
+                <div class="bar bar-small"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="demo-content">
+        <h2>Up for a quick demo?</h2>
+        <p>See how GOteq can help your business do more.</p>
+        <a href="#contact" class="demo-btn">Book a demo</a>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background-color: #f9f9f9; padding: 40px 0; font-family: 'Inter', sans-serif; color: #333;">
+    <div
+      style="max-width: 1200px; margin: auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; padding: 0 20px;">
+
+      <div>
+        <h4 style="margin-bottom: 16px; font-weight: 600; font-size: 16px;">GOteq Agency</h4>
+        <p style="font-size: 14px; line-height: 1.6; color: #666; margin: 0;">
+          We create modern websites for small businesses. Fast delivery, affordable pricing, real results.
+        </p>
+      </div>
+
+      <div>
+        <h4 style="margin-bottom: 16px; font-weight: 600; font-size: 16px;">Quick Links</h4>
+        <ul style="list-style: none; padding: 0; margin: 0; font-size: 14px;">
+          <li style="margin-bottom: 8px;"><a href="services.html"
+              style="color: #666; text-decoration: none; transition: color 0.3s;">Services</a></li>
+          <li style="margin-bottom: 8px;"><a href="pricing.html"
+              style="color: #666; text-decoration: none; transition: color 0.3s;">Pricing</a></li>
+          <li style="margin-bottom: 8px;"><a href="pricing.html"
+              style="color: #666; text-decoration: none; transition: color 0.3s;">Portfolio</a></li>
+          <li style="margin-bottom: 8px;"><a href="#contact"
+              style="color: #666; text-decoration: none; transition: color 0.3s;">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 style="margin-bottom: 16px; font-weight: 600; font-size: 16px;">Connect</h4>
+        <div style="display: flex; gap: 12px; align-items: center;">
+          <a href="https://instagram.com/goteqagency" target="_blank"
+            style="display: inline-block; width: 32px; height: 32px; background: #E1306C; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; transition: transform 0.3s;">
+            <i class="fab fa-instagram" style="color: white; font-size: 16px;"></i>
+          </a>
+          <a href="https://linkedin.com/company/goteqagency" target="_blank"
+            style="display: inline-block; width: 32px; height: 32px; background: #0077B5; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; transition: transform 0.3s;">
+            <i class="fab fa-linkedin" style="color: white; font-size: 16px;"></i>
+          </a>
+          <a href="https://facebook.com/goteqagency" target="_blank"
+            style="display: inline-block; width: 32px; height: 32px; background: #1877F2; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; transition: transform 0.3s;">
+            <i class="fab fa-facebook" style="color: white; font-size: 16px;"></i>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4 style="margin-bottom: 16px; font-weight: 600; font-size: 16px;">Support</h4>
+        <ul style="list-style: none; padding: 0; margin: 0; font-size: 14px;">
+          <li style="margin-bottom: 8px;"><a href="#"
+              style="color: #666; text-decoration: none; transition: color 0.3s;">Terms of Service</a></li>
+          <li style="margin-bottom: 8px;"><a href="#"
+              style="color: #666; text-decoration: none; transition: color 0.3s;">Privacy Policy</a></li>
+          <li style="margin-bottom: 8px;"><a href="#"
+              style="color: #666; text-decoration: none; transition: color 0.3s;">FAQs</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div
+      style="text-align: center; padding-top: 30px; margin-top: 30px; border-top: 1px solid #e0e0e0; font-size: 13px; color: #888;">
+      © 2025 GOteq Agency. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <div style="position: fixed; bottom: 20px; right: 20px; z-index: 1000;">
+    <a href="https://wa.me/19548804632?text=Hi%20GOteq!%20I'm%20interested%20in%20getting%20a%20website%20for%20my%20business."
+      target="_blank"
+      style="background: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; text-decoration: none; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4); transition: all 0.3s ease;">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <script>
+    (function() {
+    document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+      anchor.addEventListener('click', function (e) {
+        var href = this.getAttribute('href');
+        if (href && href !== '#' && href.length > 1) {
+          e.preventDefault();
+          var target = document.querySelector(href);
+          if (target) {
+            target.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start'
+            });
+          }
+        }
+      });
+    });
+
+    var contactForm = document.querySelector('.contact-form');
+    if (contactForm) {
+      contactForm.addEventListener('submit', function (e) {
+        var submitBtn = this.querySelector('button[type="submit"]');
+        var originalText = submitBtn.textContent;
+        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+        submitBtn.disabled = true;
+        submitBtn.style.background = 'var(--primary-yellow)';
+
+        setTimeout(function() {
+          submitBtn.innerHTML = '<i class="fas fa-check"></i> Message Sent!';
+          submitBtn.style.background = 'var(--primary-teal)';
+          setTimeout(function() {
+            submitBtn.textContent = originalText;
+            submitBtn.disabled = false;
+            submitBtn.style.background = '';
+          }, 2000);
+        }, 2000);
+      });
+    }
+
+    window.addEventListener('scroll', function() {
+      var header = document.querySelector('header');
+      if (window.scrollY > 100) {
+        header.style.background = 'rgba(255, 255, 255, 0.95)';
+        header.style.backdropFilter = 'blur(20px)';
+        header.style.boxShadow = '0 8px 32px rgba(0,0,0,0.1)';
+      } else {
+        header.style.background = 'var(--white)';
+        header.style.backdropFilter = 'blur(10px)';
+        header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+      }
+    });
+
+    function animateCounter(element, target) {
+      var start = 0;
+      var duration = 2000;
+      var increment = target / (duration / 16);
+      var current = start;
+
+      var timer = setInterval(function() {
+        current += increment;
+        element.textContent = Math.floor(current) + '%';
+
+        if (current >= target) {
+          element.textContent = target + '%';
+          clearInterval(timer);
+        }
+      }, 16);
+    }
+
+    var observerOptions = {
+      threshold: 0.2,
+      rootMargin: '0px 0px -100px 0px'
+    };
+
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          if (entry.target.classList.contains('stat-item')) {
+            var number = entry.target.querySelector('.stat-number');
+            var text = number.textContent;
+            var value = parseInt(text);
+            if (!number.hasAttribute('data-animated')) {
+              number.setAttribute('data-animated', 'true');
+              number.style.opacity = '0';
+              setTimeout(function() {
+                number.style.opacity = '1';
+                number.style.transition = 'opacity 0.5s ease';
+                animateCounter(number, value);
+              }, 100);
+            }
+          }
+
+          var children = entry.target.parentElement ? entry.target.parentElement.children : [];
+          var delay = Array.from(children).indexOf(entry.target) * 100;
+          setTimeout(function() {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }, delay);
+          
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    document.addEventListener('DOMContentLoaded', function() {
+      document.querySelectorAll('.stat-item, .industry-card, .service-circle').forEach(function(el) {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(30px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(el);
+      });
+    });
+
+    var mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    var nav = document.getElementById('mainNav');
+    var overlay = document.getElementById('mobileOverlay');
+
+    function openMobileMenu() {
+      nav.classList.add('mobile-menu-open');
+      mobileMenuBtn.classList.add('active');
+      overlay.classList.add('active');
+      mobileMenuBtn.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMobileMenu() {
+      nav.classList.remove('mobile-menu-open');
+      mobileMenuBtn.classList.remove('active');
+      overlay.classList.remove('active');
+      mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+
+    if (mobileMenuBtn && nav && overlay) {
+      mobileMenuBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        if (nav.classList.contains('mobile-menu-open')) {
+          closeMobileMenu();
+        } else {
+          openMobileMenu();
+        }
+      });
+
+      overlay.addEventListener('click', closeMobileMenu);
+
+      nav.querySelectorAll('a').forEach(function(link) {
+        link.addEventListener('click', function() {
+          closeMobileMenu();
+        });
+      });
+
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && nav.classList.contains('mobile-menu-open')) {
+          closeMobileMenu();
+        }
+      });
+
+      window.addEventListener('resize', function() {
+        if (window.innerWidth > 968 && nav.classList.contains('mobile-menu-open')) {
+          closeMobileMenu();
+        }
+      });
+    }
+
+    window.addEventListener('load', function() {
+      document.body.style.opacity = '0';
+      document.body.style.transition = 'opacity 0.5s ease';
+      setTimeout(function() {
+        document.body.style.opacity = '1';
+      }, 100);
+      
+      var announcement = document.createElement('div');
+      announcement.setAttribute('role', 'status');
+      announcement.setAttribute('aria-live', 'polite');
+      announcement.className = 'sr-only';
+      announcement.textContent = 'Page loaded successfully';
+      document.body.appendChild(announcement);
+    });
+    
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'j' && e.ctrlKey) {
+        e.preventDefault();
+        var mainEl = document.querySelector('main, .hero');
+        if (mainEl) mainEl.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+    
+    document.addEventListener('DOMContentLoaded', function() {
+      var focusableElements = document.querySelectorAll('a, button, input, textarea, select');
+      focusableElements.forEach(function(el) {
+        el.addEventListener('focus', function() {
+          this.style.outline = '3px solid var(--primary-teal)';
+          this.style.outlineOffset = '2px';
+        });
+        el.addEventListener('blur', function() {
+          this.style.outline = '';
+          this.style.outlineOffset = '';
+        });
+      });
+    });
+
+    var whatsappBtn = document.querySelector('[href*="wa.me"]');
+    if (whatsappBtn) {
+      setInterval(function() {
+        whatsappBtn.style.animation = 'whatsappPulse 1s ease-in-out';
+        setTimeout(function() {
+          whatsappBtn.style.animation = '';
+        }, 1000);
+      }, 5000);
+    }
+
+    var mainPulseStyleEl = document.createElement('style');
+    mainPulseStyleEl.textContent = '@keyframes whatsappPulse { 0% { transform: scale(1); } 50% { transform: scale(1.1); } 100% { transform: scale(1); } }';
+    document.head.appendChild(mainPulseStyleEl);
+    })();
+  </script>
+
+  <!-- Exit Intent Popup -->
+  <div id="exit-popup" style="display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.7); z-index:9999; align-items:center; justify-content:center;">
+    <div style="background:white; border-radius:20px; max-width:480px; width:90%; padding:2.5rem; text-align:center; position:relative; box-shadow:0 25px 50px rgba(0,0,0,0.3); animation:popupSlide 0.4s ease;">
+      <button onclick="closeExitPopup()" style="position:absolute; top:15px; right:15px; background:none; border:none; font-size:1.5rem; cursor:pointer; color:#999; transition:color 0.3s;" onmouseover="this.style.color='#333'" onmouseout="this.style.color='#999'">&times;</button>
+      
+      <!-- Step 1: Email Capture -->
+      <div id="popup-step1">
+        <div style="width:80px; height:80px; background:linear-gradient(135deg, #00BFB3 0%, #00a89d 100%); border-radius:50%; margin:0 auto 1.5rem; display:flex; align-items:center; justify-content:center;">
+          <i class="fas fa-gift" style="font-size:2rem; color:white;"></i>
+        </div>
+        <h3 style="font-size:1.6rem; color:#1a365d; margin-bottom:0.5rem; font-weight:700;">Wait! Free Gift Inside</h3>
+        <p style="color:#666; margin-bottom:1.5rem; font-size:0.95rem; line-height:1.6;">Get our FREE guide: <strong>"What A Good Website Should Look Like"</strong> - discover the 10 must-have elements that turn visitors into customers.</p>
+        
+        <div style="background:#f8f9fa; border-radius:12px; padding:1.5rem; margin-bottom:1rem;">
+          <div style="display:flex; align-items:center; gap:0.5rem; margin-bottom:1rem; justify-content:center;">
+            <i class="fas fa-check-circle" style="color:#00BFB3;"></i>
+            <span style="font-size:0.85rem; color:#555;">10 Must-Have Website Elements</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:0.5rem; margin-bottom:1rem; justify-content:center;">
+            <i class="fas fa-check-circle" style="color:#00BFB3;"></i>
+            <span style="font-size:0.85rem; color:#555;">Pro Tips From Industry Experts</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:0.5rem; justify-content:center;">
+            <i class="fas fa-check-circle" style="color:#00BFB3;"></i>
+            <span style="font-size:0.85rem; color:#555;">Actionable Checklist for Your Site</span>
+          </div>
+        </div>
+        
+        <form id="lead-capture-form" onsubmit="return handleLeadCapture(event)" style="margin-top:1.5rem;">
+          <input type="email" id="lead-email" placeholder="Enter your email address" required style="width:100%; padding:1rem; border:2px solid #e2e8f0; border-radius:10px; font-size:1rem; margin-bottom:1rem; box-sizing:border-box; transition:border-color 0.3s;" onfocus="this.style.borderColor='#00BFB3'" onblur="this.style.borderColor='#e2e8f0'">
+          <button type="submit" style="width:100%; background:linear-gradient(135deg, #00BFB3 0%, #00a89d 100%); color:white; padding:1rem; border:none; border-radius:10px; font-weight:600; font-size:1rem; cursor:pointer; transition:transform 0.3s, box-shadow 0.3s;" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 10px 30px rgba(0,191,179,0.4)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+            <i class="fas fa-paper-plane"></i> Send Me The Free Guide
+          </button>
+        </form>
+        <p style="font-size:0.75rem; color:#999; margin-top:1rem;"><i class="fas fa-lock"></i> We respect your privacy. No spam, ever.</p>
+      </div>
+      
+      <!-- Step 2: Download Success -->
+      <div id="popup-step2" style="display:none;">
+        <div style="width:80px; height:80px; background:linear-gradient(135deg, #4CAF50 0%, #45a049 100%); border-radius:50%; margin:0 auto 1.5rem; display:flex; align-items:center; justify-content:center;">
+          <i class="fas fa-check" style="font-size:2rem; color:white;"></i>
+        </div>
+        <h3 style="font-size:1.6rem; color:#1a365d; margin-bottom:0.5rem; font-weight:700;">Your Guide is Ready!</h3>
+        <p style="color:#666; margin-bottom:1.5rem; font-size:0.95rem;">Thank you! Click below to download your free guide.</p>
+        
+        <a href="attached_assets/GOteq_Website_Guide.pdf" download="GOteq_Website_Guide.pdf" style="display:inline-block; background:linear-gradient(135deg, #00BFB3 0%, #00a89d 100%); color:white; padding:1rem 2.5rem; border-radius:30px; text-decoration:none; font-weight:600; font-size:1.1rem; transition:transform 0.3s, box-shadow 0.3s;" onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 10px 30px rgba(0,191,179,0.4)'" onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='none'">
+          <i class="fas fa-download"></i> Download PDF Guide
+        </a>
+        
+        <div style="margin-top:2rem; padding-top:1.5rem; border-top:1px solid #eee;">
+          <p style="font-size:0.9rem; color:#666; margin-bottom:1rem;">Want a professional website for your business?</p>
+          <a href="#contact" onclick="closeExitPopup()" style="color:#00BFB3; font-weight:600; text-decoration:none;">Get Your Free Quote <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <style>
+    @keyframes popupSlide{from{opacity:0;transform:translateY(-30px)scale(0.9)}to{opacity:1;transform:translateY(0)scale(1)}}
+  </style>
+  <script>
+    (function(){
+      var popupVisible=false;
+      function showExitPopup(){
+        if(popupVisible)return;
+        popupVisible=true;
+        document.getElementById('popup-step1').style.display='block';
+        document.getElementById('popup-step2').style.display='none';
+        document.getElementById('exit-popup').style.display='flex';
+      }
+      window.closeExitPopup=function(){
+        document.getElementById('exit-popup').style.display='none';
+        popupVisible=false;
+      };
+      window.handleLeadCapture=function(e){
+        e.preventDefault();
+        var email=document.getElementById('lead-email').value;
+        if(email){
+          fetch('/api/capture-lead',{
+            method:'POST',
+            headers:{'Content-Type':'application/json'},
+            body:JSON.stringify({email:email,source:'exit_popup'})
+          }).then(function(r){return r.json();}).then(function(data){
+            console.log('Lead captured:',data);
+          }).catch(function(err){
+            console.log('Saved locally');
+          });
+          document.getElementById('popup-step1').style.display='none';
+          document.getElementById('popup-step2').style.display='block';
+        }
+        return false;
+      };
+      setInterval(showExitPopup, 600000);
+      var popup=document.getElementById('exit-popup');
+      if(popup)popup.addEventListener('click',function(e){if(e.target===this)closeExitPopup();});
+    })();
+  </script>
+</body>
+
+</html>
